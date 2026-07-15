@@ -1,0 +1,874 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Professional portfolio of Amrin A, a final-year B.Sc. Computer Science (Artificial Intelligence) student specializing in Python, NLP, and AI-powered applications.">
+  <title>Amrin A | B.Sc. Computer Science (Artificial Intelligence) Student Portfolio</title>
+  
+  <!-- Preconnect to Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- CSS Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+  
+  <!-- Lucide Icons CDN -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body class="dark-theme">
+  <!-- Interactive Neural Canvas Background -->
+  <canvas id="particle-canvas"></canvas>
+
+  <!-- Scroll Progress Indicator -->
+  <div id="scroll-progress"></div>
+
+  <!-- Navigation Bar -->
+  <header class="header">
+    <div class="nav-container container">
+      <a href="#" class="logo-link">
+        <div class="logo">
+          <span class="logo-glow"></span>
+          <span class="logo-text">AMRIN<span class="accent-dot">.</span>AI</span>
+        </div>
+      </a>
+      
+      <nav class="nav-menu" id="nav-menu">
+        <ul class="nav-list">
+          <li><a href="#home" class="nav-link active">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#internship" class="nav-link">Internship</a></li>
+          <li><a href="#timeline" class="nav-link">Education</a></li>
+          <li><a href="#certifications" class="nav-link">Credentials</a></li>
+          <li><a href="#contact" class="nav-link contact-btn-nav">Hire Me</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <!-- Resume download trigger -->
+        <a href="#contact" class="btn btn-secondary btn-sm nav-resume-btn">
+          <i data-lucide="download"></i> <span>Download Resume</span>
+        </a>
+        <!-- Mobile Menu Toggle -->
+        <button class="menu-toggle" id="menu-toggle" aria-label="Toggle Navigation Menu">
+          <i data-lucide="menu" class="menu-icon"></i>
+          <i data-lucide="x" class="close-icon hidden"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section id="home" class="hero-section section-padding">
+      <div class="container hero-grid">
+        <div class="hero-content scroll-reveal">
+          <div class="badge-container">
+            <span class="badge">
+              <span class="pulse-dot"></span>
+              Open for Internships & Opportunities
+            </span>
+          </div>
+          <h2 class="hero-intro">Hi, I'm Amrin A</h2>
+          <h1 class="hero-title">
+            <span class="typewriter-container">
+              <span id="typewriter-text"></span><span class="typewriter-cursor">|</span>
+            </span>
+          </h1>
+          <p class="hero-subtitle">
+            Final-year Computer Science (Artificial Intelligence) student passionate about building AI-powered applications, solving real-world problems, and continuously learning emerging technologies.
+          </p>
+          
+          <div class="hero-actions">
+            <a href="#contact" class="btn btn-primary">
+              <span>Contact Me</span>
+              <i data-lucide="arrow-right"></i>
+            </a>
+            <a href="#projects" class="btn btn-secondary">
+              <span>View Projects</span>
+            </a>
+            <a href="#" class="btn btn-tertiary resume-download-trigger">
+              <i data-lucide="download"></i>
+              <span>Download Resume</span>
+            </a>
+          </div>
+
+          <!-- Quick Stats Panel for Recruiters -->
+          <div class="hero-stats glass-card">
+            <div class="stat-item">
+              <span class="stat-number" data-target="8.26" data-decimals="2">0.00</span>
+              <span class="stat-label">B.Sc. CGPA</span>
+            </div>
+            <div class="divider"></div>
+            <div class="stat-item">
+              <span class="stat-number" data-target="2" data-decimals="0">0</span>
+              <span class="stat-label">AI Projects</span>
+            </div>
+            <div class="divider"></div>
+            <div class="stat-item">
+              <span class="stat-number">SIH</span>
+              <span class="stat-label">SIH '25 Selection</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- AI Graphic / Visualization Container -->
+        <div class="hero-graphic scroll-reveal">
+          <div class="neural-sphere-container">
+            <div class="sphere-orb"></div>
+            <div class="sphere-ring ring-1"></div>
+            <div class="sphere-ring ring-2"></div>
+            <div class="sphere-ring ring-3"></div>
+            <div class="hud-box glass-card data-card-1">
+              <i data-lucide="cpu" class="text-cyan"></i>
+              <div>
+                <h4>NLP Systems</h4>
+                <p>Digital Distraction & Legal AI</p>
+              </div>
+            </div>
+            <div class="hud-box glass-card data-card-2">
+              <i data-lucide="trophy" class="text-amber"></i>
+              <div>
+                <h4>SIH '25</h4>
+                <p>Selected Candidate</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Me Section -->
+    <section id="about" class="about-section section-padding section-border">
+      <div class="container">
+        <div class="section-header scroll-reveal">
+          <span class="section-tag">About Me</span>
+          <h2 class="section-title">The AI Mindset</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-text-content scroll-reveal">
+            <p class="lead-text">
+              I am a final-year B.Sc. Computer Science (Artificial Intelligence) student at Rathinam College of Arts and Science.
+            </p>
+            <p class="about-paragraph">
+              With a current CGPA of <strong>8.26</strong>, my academic and project experiences revolve around leveraging Artificial Intelligence, Natural Language Processing (NLP), and Python to build impactful tools. I thrive on problem-solving, exploring emerging technologies, and turning complex logical challenges into elegant, user-friendly solutions. I am currently seeking internship and full-time opportunities.
+            </p>
+
+            <div class="details-list">
+              <div class="detail-item">
+                <i data-lucide="graduation-cap" class="text-blue"></i>
+                <div>
+                  <strong>College:</strong>
+                  <span>Rathinam College of Arts and Science</span>
+                </div>
+              </div>
+              <div class="detail-item">
+                <i data-lucide="map-pin" class="text-violet"></i>
+                <div>
+                  <strong>Location:</strong>
+                  <span>Palakkad, Kerala, India</span>
+                </div>
+              </div>
+              <div class="detail-item">
+                <i data-lucide="briefcase" class="text-cyan"></i>
+                <div>
+                  <strong>Status:</strong>
+                  <span>Looking for Internship / Full-time opportunities</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="about-cards scroll-reveal">
+            <div class="card-gradient-border glass-card objective-card">
+              <div class="card-icon-wrapper">
+                <i data-lucide="target" class="card-icon"></i>
+              </div>
+              <h3>Career Path</h3>
+              <p>
+                Highly motivated to utilize Python coding, NLP, and technical communication skills to contribute to AI-driven products. Passionate about ongoing self-improvement and practical AI implementations.
+              </p>
+            </div>
+            
+            <div class="card-gradient-border glass-card objective-card">
+              <div class="card-icon-wrapper">
+                <i data-lucide="sparkles" class="card-icon text-cyan"></i>
+              </div>
+              <h3>Key Interests</h3>
+              <ul>
+                <li>Artificial Intelligence & Deep Learning Foundations</li>
+                <li>Natural Language Processing & LLMs</li>
+                <li>Python Application Development</li>
+                <li>Digital Productivity Solutions</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills-section section-padding section-border">
+      <div class="container">
+        <div class="section-header scroll-reveal">
+          <span class="section-tag">Core Capabilities</span>
+          <h2 class="section-title">Skills & Expertise</h2>
+        </div>
+
+        <div class="skills-layout">
+          <!-- Technical Skills Section -->
+          <div class="skills-box scroll-reveal">
+            <h3 class="skills-category-title"><i data-lucide="code" class="text-blue"></i> Technical Skills</h3>
+            <div class="skills-progress-grid">
+              
+              <!-- Python -->
+              <div class="skill-bar-card glass-card">
+                <div class="skill-info">
+                  <span class="skill-name">Python</span>
+                  <span class="skill-percentage">90%</span>
+                </div>
+                <div class="progress-bg">
+                  <div class="progress-fill" data-progress="90%"></div>
+                </div>
+              </div>
+
+              <!-- Streamlit -->
+              <div class="skill-bar-card glass-card">
+                <div class="skill-info">
+                  <span class="skill-name">Streamlit</span>
+                  <span class="skill-percentage">80%</span>
+                </div>
+                <div class="progress-bg">
+                  <div class="progress-fill" data-progress="80%"></div>
+                </div>
+              </div>
+
+              <!-- Chrome Extension Development -->
+              <div class="skill-bar-card glass-card">
+                <div class="skill-info">
+                  <span class="skill-name">Chrome Extension Dev</span>
+                  <span class="skill-percentage">75%</span>
+                </div>
+                <div class="progress-bg">
+                  <div class="progress-fill" data-progress="75%"></div>
+                </div>
+              </div>
+
+              <!-- NLP Basics -->
+              <div class="skill-bar-card glass-card">
+                <div class="skill-info">
+                  <span class="skill-name">NLP Basics</span>
+                  <span class="skill-percentage">80%</span>
+                </div>
+                <div class="progress-bg">
+                  <div class="progress-fill" data-progress="80%"></div>
+                </div>
+              </div>
+
+              <!-- AI Fundamentals -->
+              <div class="skill-bar-card glass-card">
+                <div class="skill-info">
+                  <span class="skill-name">AI Fundamentals</span>
+                  <span class="skill-percentage">85%</span>
+                </div>
+                <div class="progress-bg">
+                  <div class="progress-fill" data-progress="85%"></div>
+                </div>
+              </div>
+
+              <!-- HTML & CSS -->
+              <div class="skill-bar-card glass-card">
+                <div class="skill-info">
+                  <span class="skill-name">HTML & CSS</span>
+                  <span class="skill-percentage">85%</span>
+                </div>
+                <div class="progress-bg">
+                  <div class="progress-fill" data-progress="85%"></div>
+                </div>
+              </div>
+
+              <!-- MS Excel -->
+              <div class="skill-bar-card glass-card">
+                <div class="skill-info">
+                  <span class="skill-name">MS Excel</span>
+                  <span class="skill-percentage">75%</span>
+                </div>
+                <div class="progress-bg">
+                  <div class="progress-fill" data-progress="75%"></div>
+                </div>
+              </div>
+
+            </div>
+          </div>
+
+          <!-- Side Columns for Soft Skills & Languages -->
+          <div class="skills-sidebar-grid">
+            <!-- Soft Skills -->
+            <div class="skills-sidebar-card glass-card scroll-reveal">
+              <h3 class="skills-category-title"><i data-lucide="users" class="text-violet"></i> Soft Skills</h3>
+              <div class="soft-skills-list">
+                <div class="skill-pill">
+                  <i data-lucide="message-square" class="text-cyan"></i>
+                  <span>Communication</span>
+                </div>
+                <div class="skill-pill">
+                  <i data-lucide="crown" class="text-amber"></i>
+                  <span>Leadership</span>
+                </div>
+                <div class="skill-pill">
+                  <i data-lucide="brain" class="text-rose"></i>
+                  <span>Critical Thinking</span>
+                </div>
+                <div class="skill-pill">
+                  <i data-lucide="users" class="text-emerald"></i>
+                  <span>Teamwork</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Languages -->
+            <div class="skills-sidebar-card glass-card scroll-reveal">
+              <h3 class="skills-category-title"><i data-lucide="languages" class="text-rose"></i> Languages</h3>
+              <div class="languages-list">
+                <div class="lang-item">
+                  <span class="lang-name">English</span>
+                  <span class="lang-dots">
+                    <span class="dot filled"></span>
+                    <span class="dot filled"></span>
+                    <span class="dot filled"></span>
+                    <span class="dot filled"></span>
+                    <span class="dot"></span>
+                  </span>
+                </div>
+                <div class="lang-item">
+                  <span class="lang-name">Malayalam</span>
+                  <span class="lang-dots">
+                    <span class="dot filled"></span>
+                    <span class="dot filled"></span>
+                    <span class="dot filled"></span>
+                    <span class="dot filled"></span>
+                    <span class="dot filled"></span>
+                  </span>
+                </div>
+                <div class="lang-item">
+                  <span class="lang-name">Tamil</span>
+                  <span class="lang-dots">
+                    <span class="dot filled"></span>
+                    <span class="dot filled"></span>
+                    <span class="dot filled"></span>
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                  </span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects-section section-padding section-border">
+      <div class="container">
+        <div class="section-header scroll-reveal">
+          <span class="section-tag">Academic Portfolio</span>
+          <h2 class="section-title">AI & NLP Projects</h2>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Project 1: Study Goal Keeper -->
+          <div class="project-card glass-card scroll-reveal">
+            <div class="project-image-placeholder">
+              <div class="project-mesh"></div>
+              <div class="project-icon-glow bg-blue">
+                <i data-lucide="focus" class="text-blue"></i>
+              </div>
+              <div class="project-overlay-data">
+                <span>NLP Engine Active</span>
+              </div>
+            </div>
+            <div class="project-info">
+              <div class="project-tags">
+                <span class="tag">Python</span>
+                <span class="tag">NLP</span>
+                <span class="tag">Chrome Extension</span>
+              </div>
+              <h3 class="project-card-title">Study Goal Keeper</h3>
+              <p class="project-card-desc">
+                An AI-powered Chrome extension designed to detect digital distractions, improve productivity, and help students stay focused. The extension processes active page titles and textual structures using NLP classification.
+              </p>
+              <ul class="project-features">
+                <li><i data-lucide="check" class="text-cyan"></i> Detects distracting websites in real-time</li>
+                <li><i data-lucide="check" class="text-cyan"></i> Provides productivity insights and statistics</li>
+                <li><i data-lucide="check" class="text-cyan"></i> Focus tracking dashboard for active sessions</li>
+              </ul>
+              <div class="project-links">
+                <!-- Placeholders for GitHub & Demo links -->
+                <a href="https://github.com/amrin-a" target="_blank" class="project-link-btn" aria-label="GitHub Repository">
+                  <i data-lucide="github"></i> Repository
+                </a>
+                <a href="#" class="project-link-btn demo-btn" onclick="return false;">
+                  <i data-lucide="external-link"></i> Live Demo
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 2: Legal Advice Assistant -->
+          <div class="project-card glass-card scroll-reveal">
+            <div class="project-image-placeholder">
+              <div class="project-mesh"></div>
+              <div class="project-icon-glow bg-violet">
+                <i data-lucide="scale" class="text-violet"></i>
+              </div>
+              <div class="project-overlay-data">
+                <span>Streamlit UI Active</span>
+              </div>
+            </div>
+            <div class="project-info">
+              <div class="project-tags">
+                <span class="tag">Python</span>
+                <span class="tag">Streamlit</span>
+                <span class="tag">NLP</span>
+              </div>
+              <h3 class="project-card-title">Legal Advice Assistant</h3>
+              <p class="project-card-desc">
+                An AI-powered legal assistant web application that answers user legal queries using NLP and provides simplified, context-aware legal guidance.
+              </p>
+              <ul class="project-features">
+                <li><i data-lucide="check" class="text-cyan"></i> Context-aware responses to plain English text</li>
+                <li><i data-lucide="check" class="text-cyan"></i> Simple, user-friendly interactive interface</li>
+                <li><i data-lucide="check" class="text-cyan"></i> Instantly generated guidelines mapping to relevant laws</li>
+              </ul>
+              <div class="project-links">
+                <!-- Placeholders for GitHub & Demo links -->
+                <a href="https://github.com/amrin-a" target="_blank" class="project-link-btn" aria-label="GitHub Repository">
+                  <i data-lucide="github"></i> Repository
+                </a>
+                <a href="#" class="project-link-btn demo-btn" onclick="return false;">
+                  <i data-lucide="external-link"></i> Live Demo
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Internship Section -->
+    <section id="internship" class="internship-section section-padding section-border">
+      <div class="container">
+        <div class="section-header scroll-reveal">
+          <span class="section-tag">Professional Experience</span>
+          <h2 class="section-title">Internship</h2>
+        </div>
+
+        <div class="internship-content glass-card scroll-reveal">
+          <div class="internship-header">
+            <div class="internship-company-info">
+              <div class="internship-icon-box">
+                <i data-lucide="briefcase" class="text-cyan"></i>
+              </div>
+              <div>
+                <h3 class="internship-title">Technical Documentation Intern</h3>
+                <h4 class="internship-company text-cyan">Rathinam Global University</h4>
+              </div>
+            </div>
+            <span class="internship-date">2026</span>
+          </div>
+          
+          <div class="internship-body">
+            <p class="internship-desc">
+              Worked closely within dynamic university team systems to structure technical guidelines and ensure document maintenance. Focus areas:
+            </p>
+            <ul class="internship-bullets">
+              <li>
+                <i data-lucide="check-circle" class="text-cyan"></i>
+                <div>
+                  <strong>Technical Documentation:</strong>
+                  <span>Synthesized technical requirements and specifications into understandable reference materials.</span>
+                </div>
+              </li>
+              <li>
+                <i data-lucide="check-circle" class="text-cyan"></i>
+                <div>
+                  <strong>Knowledge Base Creation:</strong>
+                  <span>Constructed structured internal references to expedite team onboarding.</span>
+                </div>
+              </li>
+              <li>
+                <i data-lucide="check-circle" class="text-cyan"></i>
+                <div>
+                  <strong>User Manuals:</strong>
+                  <span>Wrote descriptive and accurate usage instructions for administrative software.</span>
+                </div>
+              </li>
+              <li>
+                <i data-lucide="check-circle" class="text-cyan"></i>
+                <div>
+                  <strong>Documentation Maintenance:</strong>
+                  <span>Revised older documentation logs to reflect new features and API version modifications.</span>
+                </div>
+              </li>
+              <li>
+                <i data-lucide="check-circle" class="text-cyan"></i>
+                <div>
+                  <strong>Cross-team Collaboration:</strong>
+                  <span>Communicated directly with developers, product managers, and testers to resolve documentation gaps.</span>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education Timeline Section -->
+    <section id="timeline" class="timeline-section section-padding section-border">
+      <div class="container">
+        <div class="section-header scroll-reveal">
+          <span class="section-tag">Academic Timeline</span>
+          <h2 class="section-title">Education</h2>
+        </div>
+
+        <div class="timeline-container">
+          <!-- Timeline Vertical Line -->
+          <div class="timeline-line"></div>
+
+          <!-- B.Sc. CS (AI) -->
+          <div class="timeline-item left scroll-reveal">
+            <div class="timeline-marker">
+              <i data-lucide="graduation-cap"></i>
+            </div>
+            <div class="timeline-content glass-card">
+              <span class="timeline-date">Undergraduate (Current)</span>
+              <h3 class="timeline-title">B.Sc. Computer Science (Artificial Intelligence)</h3>
+              <h4 class="timeline-subtitle text-cyan">Rathinam College of Arts and Science</h4>
+              <p class="timeline-desc">
+                Specialized coursework focusing on core computer science foundations, algorithm design, NLP, and machine learning principles.
+              </p>
+              <div class="timeline-scorecard">
+                <span class="score-label">Current CGPA</span>
+                <span class="score-value"><span class="counter" data-target="8.26" data-decimals="2">0.00</span> / 10.0</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- HSC -->
+          <div class="timeline-item right scroll-reveal">
+            <div class="timeline-marker">
+              <i data-lucide="award"></i>
+            </div>
+            <div class="timeline-content glass-card">
+              <span class="timeline-date">Higher Secondary School</span>
+              <h3 class="timeline-title">HSC</h3>
+              <p class="timeline-desc">Focus in Computer Science, Mathematics, and Physical Science streams.</p>
+              <div class="timeline-scorecard">
+                <span class="score-label">HSC Grade Percentage</span>
+                <span class="score-value"><span class="counter" data-target="96" data-decimals="0">0</span>%</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- SSLC -->
+          <div class="timeline-item left scroll-reveal">
+            <div class="timeline-marker">
+              <i data-lucide="award"></i>
+            </div>
+            <div class="timeline-content glass-card">
+              <span class="timeline-date">High School</span>
+              <h3 class="timeline-title">SSLC</h3>
+              <p class="timeline-desc">Secondary School Leaving Certificate (SSLC) with exceptional performance.</p>
+              <div class="timeline-scorecard">
+                <span class="score-label">SSLC Grade Percentage</span>
+                <span class="score-value"><span class="counter" data-target="99.9" data-decimals="1">0.0</span>%</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Certifications & Achievements Section -->
+    <section id="certifications" class="certifications-section section-padding section-border">
+      <div class="container">
+        <div class="section-header scroll-reveal">
+          <span class="section-tag">Credentials</span>
+          <h2 class="section-title">Certifications & Achievements</h2>
+        </div>
+
+        <div class="credentials-layout">
+          <!-- Achievements (Left Column) -->
+          <div class="achievements-section scroll-reveal">
+            <h3 class="sub-section-title"><i data-lucide="trophy" class="text-amber"></i> Key Achievement</h3>
+            
+            <div class="achievement-glowing-card glass-card">
+              <div class="achievement-header">
+                <div class="trophy-wrapper">
+                  <i data-lucide="trophy" class="achievement-trophy text-amber"></i>
+                  <span class="trophy-glow"></span>
+                </div>
+                <div>
+                  <h4 class="achievement-title">Smart India Hackathon (SIH) 2025</h4>
+                  <p class="achievement-status text-cyan">Selected Candidate</p>
+                </div>
+              </div>
+              <p class="achievement-desc">
+                Selected for the prestigious <strong>Smart India Hackathon (SIH) 2025</strong>. Prototyped innovative algorithmic solutions, demonstrated active coding, and collaborated under intense timelines.
+              </p>
+            </div>
+          </div>
+
+          <!-- Certifications (Right Column) -->
+          <div class="certifications-section scroll-reveal">
+            <h3 class="sub-section-title"><i data-lucide="award" class="text-violet"></i> Certifications</h3>
+            
+            <div class="certifications-list">
+              <!-- Cert 1 -->
+              <div class="cert-card-premium glass-card">
+                <div class="cert-icon-box">
+                  <i data-lucide="award" class="text-cyan"></i>
+                </div>
+                <div class="cert-info">
+                  <div class="cert-header">
+                    <h4>Understanding Incubation and Entrepreneurship</h4>
+                    <span class="cert-score">NPTEL (86%)</span>
+                  </div>
+                  <p>Acquired vital context regarding business prototyping, tech incubation frameworks, and venture setups.</p>
+                </div>
+              </div>
+
+              <!-- Cert 2 -->
+              <div class="cert-card-premium glass-card">
+                <div class="cert-icon-box">
+                  <i data-lucide="award" class="text-cyan"></i>
+                </div>
+                <div class="cert-info">
+                  <div class="cert-header">
+                    <h4>Generative AI: Prompt Engineering Basics</h4>
+                    <span class="cert-score">IBM (Coursera)</span>
+                  </div>
+                  <p>Mastered strategies for LLM interaction, structured prompt optimization, and system-level contexts.</p>
+                </div>
+              </div>
+
+              <!-- Cert 3 -->
+              <div class="cert-card-premium glass-card">
+                <div class="cert-icon-box">
+                  <i data-lucide="award" class="text-cyan"></i>
+                </div>
+                <div class="cert-info">
+                  <div class="cert-header">
+                    <h4>Introduction to Artificial Intelligence</h4>
+                    <span class="cert-score">IBM (Coursera)</span>
+                  </div>
+                  <p>Studied AI foundation metrics, neural network structures, search algorithms, and machine ethics.</p>
+                </div>
+              </div>
+
+              <!-- Cert 4 -->
+              <div class="cert-card-premium glass-card">
+                <div class="cert-icon-box">
+                  <i data-lucide="award" class="text-cyan"></i>
+                </div>
+                <div class="cert-info">
+                  <div class="cert-header">
+                    <h4>Effective Leadership</h4>
+                    <span class="cert-score">HP LIFE</span>
+                  </div>
+                  <p>Developed key collaborative leading techniques, task prioritization models, and team alignments.</p>
+                </div>
+              </div>
+
+              <!-- Cert 5 -->
+              <div class="cert-card-premium glass-card">
+                <div class="cert-icon-box">
+                  <i data-lucide="award" class="text-cyan"></i>
+                </div>
+                <div class="cert-info">
+                  <div class="cert-header">
+                    <h4>Business Communication</h4>
+                    <span class="cert-score">HP LIFE</span>
+                  </div>
+                  <p>Learned metrics for professional reporting, cross-organizational communications, and speech craft.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Hobbies Section -->
+    <section id="hobbies" class="hobbies-section section-padding section-border">
+      <div class="container">
+        <div class="section-header scroll-reveal">
+          <span class="section-tag">Outside Academics</span>
+          <h2 class="section-title">Hobbies</h2>
+        </div>
+
+        <div class="hobbies-grid">
+          <!-- Hobby 1 -->
+          <div class="hobby-card glass-card scroll-reveal">
+            <div class="hobby-icon-box">
+              <i data-lucide="brain-circuit" class="text-cyan"></i>
+            </div>
+            <h3>Artificial Intelligence</h3>
+            <p>Continuously tracking machine learning, reading research blogs, and analyzing next-generation generative AI frameworks.</p>
+          </div>
+
+          <!-- Hobby 2 -->
+          <div class="hobby-card glass-card scroll-reveal">
+            <div class="hobby-icon-box">
+              <i data-lucide="sparkles" class="text-violet"></i>
+            </div>
+            <h3>Emerging Technologies</h3>
+            <p>Exploring modern computing platforms, decentralized apps, and cutting-edge software paradigms.</p>
+          </div>
+
+          <!-- Hobby 3 -->
+          <div class="hobby-card glass-card scroll-reveal">
+            <div class="hobby-icon-box">
+              <i data-lucide="wrench" class="text-rose"></i>
+            </div>
+            <h3>Learning New Software Tools</h3>
+            <p>Getting hands-on experience with productivity enhancers, documentation platforms, UI kits, and development tools.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section section-padding section-border">
+      <div class="container">
+        <div class="section-header scroll-reveal">
+          <span class="section-tag">Let's Connect</span>
+          <h2 class="section-title">Contact Me</h2>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Contact Details Card -->
+          <div class="contact-info-card glass-card scroll-reveal">
+            <h3>Recruiter Channels</h3>
+            <p>I am actively seeking internships and full-time opportunities. Drop a message or reach out through my official channels below.</p>
+            
+            <div class="info-details">
+              <!-- Email -->
+              <a href="mailto:amrinhakkim765@gmail.com" class="info-link" id="contact-email-link">
+                <div class="info-icon">
+                  <i data-lucide="mail"></i>
+                </div>
+                <div class="info-content">
+                  <span class="info-label">Email Me</span>
+                  <span class="info-value">amrinhakkim765@gmail.com</span>
+                </div>
+              </a>
+
+              <!-- Phone -->
+              <a href="tel:+917559815979" class="info-link" id="contact-phone-link">
+                <div class="info-icon">
+                  <i data-lucide="phone"></i>
+                </div>
+                <div class="info-content">
+                  <span class="info-label">Call Me</span>
+                  <span class="info-value">+91 7559815979</span>
+                </div>
+              </a>
+
+              <!-- LinkedIn -->
+              <a href="https://linkedin.com/in/amrin-a-" target="_blank" class="info-link" id="contact-linkedin-link">
+                <div class="info-icon">
+                  <i data-lucide="linkedin"></i>
+                </div>
+                <div class="info-content">
+                  <span class="info-label">LinkedIn Connection</span>
+                  <span class="info-value">linkedin.com/in/amrin-a-</span>
+                </div>
+              </a>
+
+              <!-- Location -->
+              <div class="info-link no-click" id="contact-location-info">
+                <div class="info-icon">
+                  <i data-lucide="map-pin"></i>
+                </div>
+                <div class="info-content">
+                  <span class="info-label">Location</span>
+                  <span class="info-value">Palakkad, Kerala, India</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Instant Actions -->
+            <div class="instant-actions">
+              <button class="btn btn-secondary btn-full resume-download-trigger">
+                <i data-lucide="printer"></i> Save Portfolio as PDF / CV
+              </button>
+            </div>
+          </div>
+
+          <!-- Contact Form -->
+          <div class="contact-form-card glass-card scroll-reveal">
+            <h3>Send a Message</h3>
+            <form id="contact-form" onsubmit="return false;">
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="form-name">Your Name</label>
+                  <input type="text" id="form-name" placeholder="John Doe" required>
+                </div>
+                <div class="form-group">
+                  <label for="form-email">Your Email</label>
+                  <input type="email" id="form-email" placeholder="john@company.com" required>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="form-subject">Subject</label>
+                <input type="text" id="form-subject" placeholder="Internship / Role Discussion" required>
+              </div>
+
+              <div class="form-group">
+                <label for="form-message">Message</label>
+                <textarea id="form-message" rows="5" placeholder="Hi Amrin, we would love to connect..." required></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-full" id="submit-btn">
+                <span>Send Message</span>
+                <i data-lucide="send"></i>
+              </button>
+
+              <div id="form-status" class="form-status hidden">
+                <i data-lucide="check-circle" class="success-icon"></i>
+                <p>Message sent successfully! Thank you for reaching out.</p>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <p class="copyright">Designed & Developed by Amrin A</p>
+      <div class="footer-links">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scroll to Top Button -->
+  <button class="scroll-to-top hidden" id="scroll-to-top" aria-label="Scroll to top">
+    <i data-lucide="arrow-up"></i>
+  </button>
+
+  <!-- JS Logic -->
+  <script src="main.js"></script>
+</body>
+</html>
